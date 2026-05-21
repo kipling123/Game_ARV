@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+
+:root {
+  /* HSL Tailored Color Palette */
+  --bg-dark: hsl(220, 15%, 15%);
+  --bg-room: hsl(43, 93%, 92%);
+  --bg-day: hsl(37, 88%, 82%);
+  --bg-morning: hsl(37, 89%, 88%);
+  
+  --panel: hsl(40, 95%, 83%);
+  --panel-dark: hsl(37, 45%, 65%);
+  
+  --red: hsl(0, 80%, 55%);
+  --red-dark: hsl(0, 75%, 40%);
+  --green: hsl(140, 55%, 45%);
+  --yellow: hsl(45, 100%, 52%);
+  --gold: hsl(43, 85%, 50%);
+  --white: hsl(0, 0%, 100%);
+  --black: hsl(0, 0%, 10%);
+  --gray: hsl(210, 10%, 60%);
+  --gray-dark: hsl(210, 12%, 30%);
+  
+  --warn-bg: hsl(45, 100%, 94%);
+  --warn-border: hsl(35, 75%, 50%);
+  
+  --text-dark: hsl(25, 60%, 16%);
+  --hp-green: hsl(142, 70%, 45%);
+  --hp-red: hsl(350, 75%, 50%);
+  
+  /* Font Stacks */
+  --font-sans: 'Fredoka', 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-title: 'Fredoka', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #121214;
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--panel-dark);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-dark);
+}
